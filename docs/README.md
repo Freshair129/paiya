@@ -23,6 +23,7 @@
 | [architecture/contracts/continuity-drill.md](architecture/contracts/continuity-drill.md) | worker สำหรับ fixture จุดจำลองการหยุด และสคริปต์ซ้อมความต่อเนื่อง O4 | เจ้าของ Worker และ QA |
 | [operations/windows-install.md](operations/windows-install.md) | ติดตั้ง เริ่มระบบ สำรอง ตรวจสุขภาพ อัปเกรด กู้คืน และซ้อมความต่อเนื่องบน Windows สำหรับ O3 | เจ้าของระบบบนเครื่อง Windows |
 | [architecture/external-collector.md](architecture/external-collector.md) | สเปก Collector ใน subproject `collector/` ที่รันแยกจาก Paiya ตั้งกลุ่ม อ่านฟีด เก็บหลักฐาน ส่ง inbox และตรวจรับด้วย fixture | เจ้าของ Collector + ผู้ดูแล inbox |
+| [proposals/CR-01-facebook-group-event-ingestion.md](proposals/CR-01-facebook-group-event-ingestion.md) | ข้อเสนอเปลี่ยนเป็น Notification-assisted event ingestion สำหรับ Facebook Groups, multi-user isolation, permission boundaries และเกณฑ์พิสูจน์ความเป็นไปได้ | Product owner + Tech lead |
 | [architecture/contracts/collector-inbox.md](architecture/contracts/collector-inbox.md) | รูปแบบ inbox ของ Collector การตรวจ การนำเข้าที่เจ้าของอนุมัติสำหรับ I2 และการล้างตามอายุ | เจ้าของ Worker และฐานข้อมูล |
 | [architecture/views/erd.md](architecture/views/erd.md) | ERD ของต้นทาง การสังเกต หลักฐาน ราคา และการติดตาม อ่านคู่กับข้อบังคับของแต่ละความสัมพันธ์ | Tech lead + เจ้าของฐานข้อมูล |
 | [architecture/data-model.md](architecture/data-model.md) | พจนานุกรมข้อมูล PostgreSQL ระดับตรรกะ หน่วยข้อมูล คีย์ ข้อบังคับ ดัชนี และวงจรลบ/สร้างใหม่ | เจ้าของฐานข้อมูล + API |
